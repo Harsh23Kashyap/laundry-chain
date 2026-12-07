@@ -1,0 +1,11 @@
+# Sources
+
+Phuthipong Bovornkeeratiroj, Walid A. Hanafy, David Irwin and Prashant Shenoy. *GreenThrift: Optimizing Carbon and Cost for Flexible Residential Loads*. [DOI10.1145/3724408](https://doi.org/10.1145/3724408). [Author PDF](https://lass.cs.umass.edu/papers/pdf/greenthrift25.pdf) and [OSTI copy](https://www.osti.gov/servlets/purl/2563285) match byte-for-byte.
+
+The exact read PDF has 21 pages, SHA256 79047ad5e97c97ec537a128266d36fbd1eec636f06b3db559655e26826f8d810. All pages, Algorithm1, Equations1–7, Table1, all21figures, discussion and34references were read; figures were visually inspected. There is no appendix. The author PDF retains January2025/volume1 placeholder metadata; publisher-deposited Crossref metadata gives online10May2025, volume3 issue2. The ACM PDF request returned403, so that publisher version was not read. The read PDF and publisher metadata identify CC BY4.0; this derivative uses independently written code and authored scenarios without copied paper figures.
+
+The paper reports trace-based carbon/cost results and already acknowledges washer-before-dryer dependencies, unknown durations/forecasts and trace-dependent peak effects. Its offline formulation supplies our weighted-objective and capacity baseline; its online arrival-triggered Algorithm1 is not reproduced. One job per appliance makes appliance exclusivity automatic. All jobs in this study must finish by the horizon; this completion-deadline convention is explicit. The transfer gap is authored and does not model real user availability.
+
+No official code/trace package was identified in the paper or a focused repository search; that is not proof none exists. ElectricityMaps author-access traces are unavailable here. The cited OR-Toolsv9.10 was not installed or run. Our exact exhaustive solver is a bounded independent implementation.
+
+[Official profile](https://www.cics.umass.edu/about/directory/nikko-bovornkeeratiroj) lists Teaching Faculty and completed PhD. The [personal page](https://people.cs.umass.edu/~phuthipong/) uses Phuthipong (Nikko) and retains a stale2024candidate biography. Current affiliation follows the official profile. No MS advising availability or university endorsement is inferred.

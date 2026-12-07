@@ -1,0 +1,118 @@
+{
+  "scope": "Reviewed public derivative; manifest excludes itself to avoid recursive hash",
+  "files": [
+    {
+      "path": ".github/workflows/pages.yml",
+      "bytes": 1119,
+      "sha256": "d520b7996bc43eb3cbbd74415037e97bd5dce7e8629653b6b43c217d1c00bd65"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 31,
+      "sha256": "dc7ac41fa5fa0fcaa9fc1be5cbcc389bacf58bbf2ca4313da8a2bf4f3fdf25d4"
+    },
+    {
+      "path": "FINDINGS.md",
+      "bytes": 2063,
+      "sha256": "2c21f24618c3beb49934e9930f68a6f7dc0174b1b31bc7c33f3513f2ece03b58"
+    },
+    {
+      "path": "PROTOCOL.md",
+      "bytes": 3759,
+      "sha256": "468ae420d7e49d87eb651560442595bcb010307a216b452fb0f00028f7dce483"
+    },
+    {
+      "path": "QUALITY.md",
+      "bytes": 1724,
+      "sha256": "c1f0ca8da31b49db0e173289772dd93cdf90846df1599beb942526dd8f0f66ee"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1806,
+      "sha256": "540bf4c9054f3c95469d7894a995cb0f4740c3a8ac8adddcfd1ca37ad909d9bd"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 2221,
+      "sha256": "69d20be073d3c84f52f892173f7b7b8d43af42a2d19eeec333eac2f440527fa1"
+    },
+    {
+      "path": "analysis/prospective-seal.sha256",
+      "bytes": 156,
+      "sha256": "735b3390101de2be288b7489aede9b35ba60332ac7f0add4759028f68c43c56d"
+    },
+    {
+      "path": "build.py",
+      "bytes": 823,
+      "sha256": "b2a672e99c2a3d9d821194f83d0dfd3e6f5fa41b921e62a0a6e55e5b47c78124"
+    },
+    {
+      "path": "check.py",
+      "bytes": 5641,
+      "sha256": "170cb5ace41ccaf311d47d2f7f7f45939209428e08c0c931f9d6e942eb15349e"
+    },
+    {
+      "path": "environment.json",
+      "bytes": 215,
+      "sha256": "949806ada1063da59f72b73df7d24cf87d55a2dd63bbd6c7e1b5f7b6165b44ac"
+    },
+    {
+      "path": "inputs.json",
+      "bytes": 1661,
+      "sha256": "b5fbb34d605f125d524f6758fc67551a3a4e19031593aaa9351ebde111eeb235"
+    },
+    {
+      "path": "results/independent-check.json",
+      "bytes": 680,
+      "sha256": "887abc2561127e0513691856a6fc16e3f32f55c9aadaae04f8afa24e853e4d75"
+    },
+    {
+      "path": "results/study.json",
+      "bytes": 1073795,
+      "sha256": "5016bca7d07ead5c93ebbdd49a369ffad3d1695e8af4961aa55f58d66d541e00"
+    },
+    {
+      "path": "run.py",
+      "bytes": 3717,
+      "sha256": "d07839e97a890351e04c2f994ca4d0c04bffb8b430051fd39a281d7a9e09b94f"
+    },
+    {
+      "path": "wait_for_artifact.py",
+      "bytes": 882,
+      "sha256": "09a93b9229fc24c12dc1af2f491efe763ba3f2a4ad3188c97fd3e5d72b94258b"
+    },
+    {
+      "path": "website/404.html",
+      "bytes": 252,
+      "sha256": "a08697fdb01b24f5431b96211258e3b2d8fd6cc99351d47fa4565962e14659dd"
+    },
+    {
+      "path": "website/app.0696656cb8d6a8ab.js",
+      "bytes": 7024,
+      "sha256": "0696656cb8d6a8ab4b82ec096ac539c6bda3ff3525cff0d13f0868d4d9860d01"
+    },
+    {
+      "path": "website/app.js",
+      "bytes": 7024,
+      "sha256": "0696656cb8d6a8ab4b82ec096ac539c6bda3ff3525cff0d13f0868d4d9860d01"
+    },
+    {
+      "path": "website/index.html",
+      "bytes": 12553,
+      "sha256": "17223123a0e08261349c734d33b89e1ec893b74d51b33784eb4ff3541dcadc91"
+    },
+    {
+      "path": "website/study.json",
+      "bytes": 1073795,
+      "sha256": "5016bca7d07ead5c93ebbdd49a369ffad3d1695e8af4961aa55f58d66d541e00"
+    }
+  ],
+  "excluded": [
+    "source acquisitions",
+    "private reading ledger",
+    "private email",
+    "private browser screenshots and execution logs",
+    "credentials",
+    "resumes"
+  ]
+}
