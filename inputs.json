@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "carbon_profiles": {
+    "midday": [
+      500,
+      400,
+      100,
+      200,
+      300,
+      450
+    ],
+    "early": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      450
+    ],
+    "late": [
+      500,
+      450,
+      400,
+      300,
+      200,
+      100
+    ],
+    "flat": [
+      300,
+      300,
+      300,
+      300,
+      300,
+      300
+    ]
+  },
+  "price_profiles": {
+    "midday_expensive": [
+      "1/10",
+      "3/20",
+      "1/2",
+      "2/5",
+      "1/5",
+      "1/10"
+    ],
+    "early_expensive": [
+      "1/2",
+      "2/5",
+      "3/10",
+      "1/5",
+      "3/20",
+      "1/10"
+    ],
+    "flat": [
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5",
+      "1/5"
+    ]
+  },
+  "inflexible_profiles": {
+    "clear": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "variable": [
+      1,
+      2,
+      0,
+      1,
+      2,
+      0
+    ],
+    "crowded": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  "capacities": [
+    2,
+    3
+  ],
+  "transfer_lags": [
+    0,
+    1
+  ],
+  "horizons": [
+    4,
+    5,
+    6
+  ],
+  "policies": {
+    "carbon": [
+      "1",
+      "0"
+    ],
+    "cost": [
+      "0",
+      "1"
+    ],
+    "balance": [
+      "1/1000",
+      "1"
+    ]
+  },
+  "jobs": [
+    {
+      "id": "washer",
+      "duration": 2,
+      "power": 1
+    },
+    {
+      "id": "dryer",
+      "duration": 1,
+      "power": 2
+    },
+    {
+      "id": "dishwasher",
+      "duration": 1,
+      "power": 1
+    }
+  ],
+  "interpretation": "Authored exact offline scheduling fixtures, not measured household savings or a reproduction of GreenThrift trace simulations"
+}
