@@ -1,0 +1,23 @@
+{
+  "summary": {
+    "cases": 1296,
+    "baseline_feasible": 720,
+    "baseline_infeasible": 576,
+    "chosen_baseline_breaks_chain": 472,
+    "no_chain_valid_baseline_optimum": 354,
+    "chain_feasible": 720,
+    "chain_infeasible": 576,
+    "both_feasible": 720,
+    "strict_objective_penalty": 354,
+    "objective_ties": 366
+  },
+  "feasible_schedule_records_checked": 43056,
+  "independent_state_spaces": 18,
+  "corruptions_rejected": [
+    "broken_order",
+    "altered_objective",
+    "missing_case"
+  ],
+  "study_sha256": "5016bca7d07ead5c93ebbdd49a369ffad3d1695e8af4961aa55f58d66d541e00",
+  "scope": "Separate same-author state-space implementation, not external review"
+}
